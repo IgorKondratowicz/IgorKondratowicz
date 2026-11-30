@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Igor. I am a Computer Science student at the Białystok University of Technology. I work as a JavaScript Developer at <a href="https://nordskill.com/" target="_blank">Nordskill</a>.</p>
+<p align="left">My name is Igor. I am a Computer Science student at the Białystok University of Technology. I work as a Fullstack Developer at <a href="https://nordskill.com/" target="_blank">Nordskill</a>.</p>
 
 ###
 
